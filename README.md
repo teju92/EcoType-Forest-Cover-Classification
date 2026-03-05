@@ -30,10 +30,12 @@
 
 
 **Each model is evaluated using:**
+
     Accuracy Score
     Confusion Matrix
     Classification Report (Precision, Recall, F1-Score)
 
     
  **Deployed** 
+ 
          Streamlit APP
